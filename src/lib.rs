@@ -68,7 +68,7 @@ pub fn unix_now() -> i64 {
 /// format, or `None` when it is outside jiff's representable range.
 pub fn format_local_time(unix_seconds: i64, format: &str) -> Option<String> {
     let ts = Timestamp::from_second(unix_seconds).ok()?;
-    Some(ts.to_zoned(TimeZone::system()).strftime(format).to_string())
+    Some(ts.to_zoned_datetime(TimeZone::system()).strftime(format).to_string())
 }
 
 pub fn get_hostname() -> BString {

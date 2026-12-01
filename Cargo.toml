@@ -49,22 +49,22 @@ path = "src/lib.rs"
 anstream = "1"
 anstyle = "1"
 anyhow = "1"
-bstr = { version = "1.13.1", features = ["serde"] }
-clap = { version = "4.6.7", features = ["derive", "env", "wrap_help"] }
-rand = "0.10.3"
-jiff = "0.2"
+bstr = { version = "1.14.0", features = ["serde"] }
+clap = { version = "4.6.10", features = ["derive", "env", "wrap_help"] }
+rand = "0.10.4"
+jiff = "1.0"
 uzers = "0.12.2"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = { version = "1.0.154", features = ["arbitrary_precision"] }
-regex = "1.13.1"
+regex = "1.13.2"
 hostname = "0.4.2"
-rusqlite = { version = "0.42.0", features = ["bundled", "functions"] }
+rusqlite = { version = "0.43.0", features = ["bundled", "functions"] }
 tempfile = "3.27.0"
 crossterm = { version = "0.29", features = ["use-dev-tty"] }
 nucleo = "0.5"
 toml = "1.2"
 unicode-width = "0.2"
-toml_edit = "0.25.19"
+toml_edit = "0.25.21"
 clap_complete = "4"
 libc = "0.2"
 clap_mangen = "0.3"
@@ -93,7 +93,7 @@ unnested_or_patterns = "warn"
 
 [build-dependencies]
 serde = { version = "1.0", features = ["derive"] }
-serde-saphyr = { version = "2.1", default-features = false, features = ["deserialize"] }
+serde-saphyr = { version = "2.2", default-features = false, features = ["deserialize"] }
 
 [dev-dependencies]
 assert_cmd = "2.2.2"
